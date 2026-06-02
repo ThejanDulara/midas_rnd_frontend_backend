@@ -15,7 +15,8 @@ const tools = [
   { name: 'Project Management tool', url: 'https://pm.midasmedialk.agency/', icon: '🗃️', description: 'Manage all projects in one centralized workspace' },
   { name: 'Joseph W. Ostrow – Frequency Estimator ', url: 'https://fe.midasmedialk.agency/', icon: '📐️', description: 'Frequency planning tool based on the Ostrow model for effective reach optimization' },
   { name: 'SOV/SOM Based Budget Planning tool', url: 'https://bp.midasmedialk.agency/', icon: '🎯', description: 'Manage all projects in one centralized workspace' },
-  { name: 'Coming Soon', url: 'https://www.midasmedialk.agency/dashboard', icon: '✨', description: 'Strategic budget allocation using Share of Voice and Share of Market principles' },
+  { name: 'GRP processing tool', url: 'https://dpt.midasmedialk.agency/', icon: '🧮'},
+  { name: 'Coming Soon', url: 'https://www.midasmedialk.agency/dashboard', icon: '✨'},
 ];
 
 export default function Dashboard() {

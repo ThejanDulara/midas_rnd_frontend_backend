@@ -55,6 +55,7 @@ def create_app():
             "https://pm.midasmedialk.agency",
             "https://fe.midasmedialk.agency",
             "https://bp.midasmedialk.agency",
+            "https://dpt.midasmedialk.agency",
         ]
         # ✅ Dynamically handle future subdomains
         if origin and origin.endswith(".midasmedialk.agency"):
