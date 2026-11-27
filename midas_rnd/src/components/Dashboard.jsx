@@ -8,6 +8,7 @@ const tools = [
   { name: 'Communication Objective Prioritization Tool', url: 'https://copt.midasmedialk.agency/', icon: '🧠', description: 'Data-driven prioritization engine for communication strategies' },
   { name: 'Campaign Touchpoint Scorer', url: 'https://cts.midasmedialk.agency/', icon: '📊', description: 'Campaign Touchpoint Prioritization via Weighted Communication Task Scoring' },
   { name: 'Television Media Scheduling Optimization Tool', url: 'https://opt.midasmedialk.agency/', icon: '🤖', description: 'Smart media spot allocator using mathematical optimization' },
+  { name: 'Radio Scheduling Optimization Tool', url: 'https://optr.midasmedialk.agency/', icon: '🤖', description: 'Radio spot allocator using mathematical optimization' },
   { name: 'Multimedia Reach Analyzer', url: 'https://mmmr.midasmedialk.agency/', icon: '📈', description: 'ML & genetic algorithm-based optimization for media mix' },
   { name: 'Media Objective Identifier', url: 'https://mo.midasmedialk.agency/', icon: '🧮', description: 'Filtering media objectives to streamline decision-making' },
   { name: 'Television Media Reach Predictor', url: 'https://tmrp.midasmedialk.agency/', icon: '📺', description: 'ML-based TV reach prediction for smarter planning' },
@@ -15,8 +16,8 @@ const tools = [
   { name: 'Project Management tool', url: 'https://pm.midasmedialk.agency/', icon: '🗃️', description: 'Manage all projects in one centralized workspace' },
   { name: 'Joseph W. Ostrow – Frequency Estimator ', url: 'https://fe.midasmedialk.agency/', icon: '📐️', description: 'Frequency planning tool based on the Ostrow model for effective reach optimization' },
   { name: 'SOV/SOM Based Budget Planning tool', url: 'https://bp.midasmedialk.agency/', icon: '🎯', description: 'Manage all projects in one centralized workspace' },
-  { name: 'GRP processing tool', url: 'https://dpt.midasmedialk.agency/', icon: '🧮'},
-  { name: 'Coming Soon', url: 'https://www.midasmedialk.agency/dashboard', icon: '✨'},
+  { name: 'GRP processing tool', url: 'https://dpt.midasmedialk.agency/', icon: '🧮' },
+  { name: 'Coming Soon', url: 'https://www.midasmedialk.agency/dashboard', icon: '✨' },
 ];
 
 export default function Dashboard() {

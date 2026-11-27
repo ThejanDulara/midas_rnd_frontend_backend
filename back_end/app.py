@@ -47,6 +47,7 @@ def create_app():
             "https://www.midasmedialk.agency",
             "https://copt.midasmedialk.agency",
             "https://opt.midasmedialk.agency",
+            "https://optr.midasmedialk.agency",
             "https://tmrp.midasmedialk.agency",
             "https://mo.midasmedialk.agency",
             "https://mmmr.midasmedialk.agency",
